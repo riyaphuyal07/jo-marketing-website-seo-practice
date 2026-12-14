@@ -31,7 +31,7 @@ A practical website SEO analysis project focused on evaluating a digital marketi
 
 The PDF report contains the detailed website analysis, findings, and recommendations.
 
-jo-marketing-website-seo-practice.pdf
+[View SEO Analysis Report](./jo-marketing-website-seo-practice.pdf)
 
 ## Project Learning
 
